@@ -248,16 +248,17 @@
      opacity: 0.8;
 }
  .social-list li {
-     font-size: 1.15rem;
-     background: #1e1e1f;
-     width: 32px;
-     height: 32px;
-     text-align: center;
-     border-radius: 10px;
-     padding-top: 3px;
+    font-size: 1rem;
+    background: #1e1e1f;
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }
  .social-list li:hover {
-     background: #242425;
+     background: #1a1919;
 }
  .social-list li a {
      color: #ff3225;
