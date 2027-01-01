@@ -1,183 +1,168 @@
-<!DOCTYPE html>
-<html lang="en"> 
+<!doctype html>
+<html lang="en">
 <head>
-    <!-- HTML Meta Tags -->
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A lightweight, user-friendly enhancement for Rocket League.">
-    <title>CodeRed | Rocket League</title>
-    <!-- Open Graph Meta Tags -->
-    <meta property="og:url" content="https://coderedmodding.github.io/index.html">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="CodeRed | Rocket League">
-    <meta property="og:description" content="A lightweight, user-friendly enhancement for Rocket League.">
-    <meta property="og:image" content="https://raw.githubusercontent.com/CodeRedModding/CodeRedModding.github.io/refs/heads/main/assets/images/wallpaper.jpg">
-    <meta property="og:image:width" content="1280">
-    <meta property="og:image:height" content="720">
-    <!-- Twitter Meta Tags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:domain" content="coderedmodding.github.io">
-    <meta name="twitter:url" content="https://coderedmodding.github.io/index.html">
-    <meta name="twitter:title" content="CodeRed | Rocket League">
-    <meta name="twitter:description" content="A lightweight, user-friendly enhancement for Rocket League.">
-    <meta name="twitter:image" content="https://raw.githubusercontent.com/CodeRedModding/CodeRedModding.github.io/refs/heads/main/assets/images/wallpaper.jpg">
-    <!-- Scripts & Links -->
-    <script defer src="assets/fontawesome/js/all.min.js"></script>
-    <link rel="shortcut icon" type="image/x-icon" href="./favicon.ico">
-    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.8/styles/atom-one-dark.min.css">
-    <link rel="stylesheet" href="assets/plugins/simplelightbox/simple-lightbox.min.css">
-    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-    <link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content=" lightweight, user-friendly enhancement for Rocket League.">
+  <title>CodeRed | Rocket League</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-    <header class="header fixed-top">
-        <div class="branding docs-branding">
-            <div class="container-fluid position-relative py-2">
-                <div class="docs-logo-wrapper">
-                    <div class="site-logo"><a class="navbar-brand" href="index.html"><span class="logo-text">CODE<span class="logo-text-alt">RED<span class="text-alt"> | Rocket League</span></span></span></a></div>   
-                </div>
-	            <div class="docs-top-utilities d-flex justify-content-end align-items-center">
-					<ul class="social-list list-inline mx-md-4 mx-lg-4 mb-0 d-none d-lg-flex">
-			            <li class="list-inline-item"><a href="https://discord.gg/FzEc7mFwjz"><i class="fab fa-discord fa-fw"></i></a></li>
-		                <li class="list-inline-item"><a href="https://github.com/CodeRedModding"><i class="fab fa-github fa-fw"></i></a></li>
-                        <li class="list-inline-item"><a href="https://codeberg.org/CodeRedModding"><i class="fab fa-codeberg fa-fw"></i></a></li>
-                        <li class="list-inline-item"><a href="https://bsky.app/profile/coderedmodding.bsky.social"><i class="fab fa-bluesky fa-fw"></i></a></li>
-		            </ul>
-		           <a href="https://github.com/CodeRedModding/CodeRed-Launcher/releases" class="btn btn-primary d-none d-lg-flex">Download</a>
-	            </div>
-            </div>
+  <div class="page-glow page-glow--top" aria-hidden="true"></div>
+  <div class="page-glow page-glow--bottom" aria-hidden="true"></div>
+<header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="CodeRed">
+        <span class="brand-word">CODE<span>RED</span></span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-subtitle">ROCKET LEAGUE</span>
+      </a>
+    <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="#top">Overview</a>
+        <a class="nav-link" href="#features">Features</a>
+        <a class="nav-link" href="#wiki-preview">Wiki</a>
+        <a class="nav-link" href="changelog.html">Changelog</a>
+        <span class="brand-divider" aria-hidden="true"></span>
+      </nav>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-nav" aria-expanded="false">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+    <div class="header-actions">
+        <nav class="header-socials" aria-label="CodeRed social links">
+          <a class="social-link" href="https://discord.gg/FzEc7mFwjz" target="_blank" rel="noopener noreferrer" aria-label="CodeRed on Discord" title="Join the discord" data-social="discord">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.7 5.2a18 18 0 0 0-4.4-1.4l-.6 1.2a16 16 0 0 0-4.8 0l-.6-1.2a18 18 0 0 0-4.4 1.4C2.1 9.2 1.3 13.1 1.7 17a18 18 0 0 0 5.4 2.7l1.2-1.9-1.9-.9.5-.4c3.7 1.7 7.7 1.7 11.3 0l.5.4-1.9.9 1.2 1.9a18 18 0 0 0 5.4-2.7c.5-4.5-.8-8.4-3.7-11.8ZM8.8 14.8c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.4 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg>
+          </a>
+          <a class="social-link" href="https://bsky.app/profile/coderedmodding.bsky.social" target="_blank" rel="noopener noreferrer" aria-label="CodeRed on Bluesky" title="Follow us on bluesky" data-social="bluesky">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5C8 5.6 11 9.8 12 12c1-2.2 4-6.4 6.8-8.5 2-1.5 5.2-2.7 5.2 1 0 .8-.5 6.2-.8 7.1-.9 3.1-4.1 3.9-7 3.4 5.1.9 6.4 3.8 3.6 6.7-5.3 5.5-7.6-1.4-8.2-3.2-.1-.3-.2-.5-.3-.5s-.2.2-.3.5c-.6 1.8-2.9 8.7-8.2 3.2-2.8-2.9-1.5-5.8 3.6-6.7-2.9.5-6.1-.3-7-3.4C-.9 10.7-1.4 5.3.6 3.8c0-3.7 3.2-.5 4.6-.3Z" transform="translate(1 0) scale(.91)"/></svg>
+          </a>
+          <a class="social-link" href="https://github.com/CodeRedModding" target="_blank" rel="noopener noreferrer" aria-label="CodeRed on GitHub" title="Check out our repositories" data-social="github">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.6v-2.1c-3.1.7-3.8-1.3-3.8-1.3-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.5-.3-5.1-1.3-5.1-5.5 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.5.1-3 0 0 .9-.3 3.1 1.1a10.7 10.7 0 0 1 5.6 0C17 4.9 18 5.2 18 5.2c.6 1.5.2 2.7.1 3 .7.8 1.1 1.8 1.1 3 0 4.2-2.6 5.2-5.1 5.5.4.3.8 1 .8 2v3.2c0 .4.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"/></svg>
+          </a>
+          <a class="social-link" href="https://codeberg.org/CodeRedModding" target="_blank" rel="noopener noreferrer" aria-label="CodeRed on Codeberg" title="Check out our repositories" data-social="codeberg">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.999.747A11.974 11.974 0 0 0 0 12.75c0 2.254.635 4.465 1.833 6.376L11.837 6.19c.072-.092.251-.092.323 0l4.178 5.402h-2.992l.065.239h3.113l.882 1.138h-3.674l.103.374h3.86l.777 1.003h-4.358l.135.483h4.593l.695.894h-5.038l.165.589h5.326l.609.785h-5.717l.182.65h6.038l.562.727h-6.397l.183.65h6.717A12.003 12.003 0 0 0 24 12.75 11.977 11.977 0 0 0 11.999.747zm3.654 19.104.182.65h5.326c.173-.204.353-.433.513-.65zm.385 1.377.18.65h3.563c.233-.198.485-.428.712-.65zm.383 1.377.182.648h1.203c.356-.204.685-.412 1.042-.648z"/></svg>
+          </a>
+        </nav>
+    </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero section-shell" id="top" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span>ITS TIME TO PLAY</div>
+          <h1 id="hero-title">Rocket League<br><span class="headline-accent">Your way</span></h1>
+          <p class="hero-description">Welcome to CodeRed, a lightweight, highly customizable, all-in-one mod, for Rocket League.</p>
+          <div class="hero-actions">
+            <a class="button button--primary" href="https://discord.gg/FzEc7mFwjz">Join the discord <span class="button-arrow" aria-hidden="true">↪</span></a>
+            <a class="button button--secondary" href="wiki.html#download-the-launcher"><span class="play-icon" aria-hidden="true">▶</span>Download now</a>
+          </div>
+          <div class="hero-footnote"><span class="footnote-line"></span><span>NO NONSENSE, NO CLUTTER, EVERYTHING YOU NEED BUILT IN</div>
         </div>
-    </header>
-	<div class="cta-section text-center py-5 theme-bg-dark position-relative">
-	    <div class="theme-bg-shapes-right"></div>
-	    <div class="theme-bg-shapes-left"></div>
-	    <div class="container">
-		    <h1 class="text-white mb-4"><b>CodeRed</b></h1>
-			<h4 class="text-light mb-3">A lightweight, user-friendly enhancement for Rocket League.</h4>
-		    <div class="text-center pt-3">
-			    <a class="btn btn-light" href="https://discord.gg/FzEc7mFwjz">Join the discord <i class="fab fa-discord fa-fw"></i></a>
-		    </div>
-	    </div>
+        <div class="hero-art" aria-label="Decorative CodeRed interface illustration">
+          <div class="art-orbit art-orbit--outer" aria-hidden="true"></div>
+          <div class="art-orbit art-orbit--inner" aria-hidden="true"></div>
+          <div class="art-crosshair art-crosshair--one" aria-hidden="true"></div>
+          <div class="art-crosshair art-crosshair--two" aria-hidden="true"></div>
+          <div class="art-dashboard" aria-hidden="true"><img src="assets/screenshots/dashboard-garage-0.jpg" alt=""><i></i></div>
+          <div class="art-label art-label--top"><span class="tiny-square"></span>BEST MTN DEW FLAVOR</div>
+          <div class="art-label art-label--bottom">BOYKISSER APPROVED<span class="label-line"></span></div>
+          <div class="art-card art-card--top glass-card">
+            <div class="mini-card-head"><span class="mini-icon">✳</span><span>IT JUST WORKS</span><span class="mini-card-dots">•••</span></div>
+            <div class="mini-card-title">NO BRAINCELLS REQUIRED<span>.</span></div>
+            <div class="mini-card-bars"><i></i><i></i><i></i></div>
+          </div>
+          <div class="art-card art-card--bottom glass-card">
+            <div class="card-kicker"><span class="status-dot"></span>ITS GOT EVERYTHING</div>
+            <div class="mini-link-row"><span class="mini-link-icon">⚙</span><span>Loadouts & custom training</span><span class="mini-link-arrow">↗</span></div>
+            <div class="mini-link-row"><span class="mini-link-icon">≡</span><span>Developer tools & debugging</span><span class="mini-link-arrow">↗</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="container hero-bottom-row">
+        <span class="scroll-cue"><span class="scroll-cue-wheel"></span>SCROLL TO EXPLORE</span>
+      </div>
+    </section>
+    <section class="intro-strip" aria-label="Site highlights">
+      <div class="container strip-inner">
+        <span class="strip-label">MADE TO KEEP THINGS SIMPLE</span>
+        <div class="strip-item"><span class="strip-symbol">✳</span> User friendly</div>
+        <span class="strip-divider" aria-hidden="true"></span>
+        <div class="strip-item"><span class="strip-symbol">⚙</span> Highly customizable</div>
+        <span class="strip-divider" aria-hidden="true"></span>
+         <div class="strip-item"><span class="strip-symbol">≡</span> Full documentation</div>
+      </div>
+    </section>
+    <section class="section section-features" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-mark">01</span>WHO ITS FOR</div>
+            <h2 id="features-title">Built for <span class="headline-accent">everyone</span></h2>
+          </div>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card feature-card--featured">
+            <div class="feature-card-top"><span class="feature-icon feature-icon--red">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="14.2" cy="14.1" r="4.2" /><path d="M4.1 9.1c1.2-3.3 3.8-5.3 7-5.8" /><path d="m8.9 2.5 2.4.5-.8 2.3" /></svg>
+            </span><span class="card-index">01 / TRAINING</span></div>
+            <h3>For training</h3>
+                <p>Freeplay and offline training features such as world gravity, game speed, boost management, ball and car manipulation, ball prediction, tracers, flip timers, everything you need to improve your skill set.</p>
+                <div class="feature-watermark" aria-hidden="true">01</div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card-top"><span class="feature-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.8" y="3.6" width="13.2" height="15.4" rx="1.9" /><path d="M3.1 8h12.6M6 12l2 1.5-2 1.5M9.7 15h2.1" /><circle cx="16.2" cy="14.6" r="3.4" /><path d="m18.7 17.1 2.2 2.2" /></svg>
+            </span><span class="card-index">02 / DEBUGGING</span></div>
+                <h3>For debugging</h3>
+                <p>A full suite of developer and debugging tools, export almost anything from the game to json or csv, scan for functions, view the games reflection system in real time, browse loaded textures, render product thumbnails, and much more.</p>
+                <div class="feature-watermark" aria-hidden="true">02</div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card-top"><span class="feature-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8c-5 0-9 3.7-9 8.5 0 4.8 3.7 8.8 8.4 8.8h.8c1.5 0 2.3-1.3 1.6-2.6l-.4-.8c-.5-1 .2-2.1 1.3-2.1h1.2c2.6 0 4.8-2 4.8-4.7 0-4-3.8-7.1-8.7-7.1Z" /><circle cx="7.7" cy="10" r="1" /><circle cx="11.6" cy="7.1" r="1" /><circle cx="16" cy="8.4" r="1" /><circle cx="7.9" cy="14.3" r="1" /></svg>
+            </span><span class="card-index">03 / CUSTOMIZATION</span></div>
+                <h3>For you</h3>
+                <p>Customize the game to make it fit you, change stadium colors, the main menu background, disable rocket pass, disable the item shop, show expanded and detailed discord rich presence info, customize your loadout, customize your title, its got it all.</p>
+            <div class="feature-watermark" aria-hidden="true">03</div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section section-about" id="about" aria-labelledby="about-title">
+      <div class="container about-panel">
+        <div class="art-terminal" aria-hidden="true"><img src="assets/screenshots/terminal-0.png" alt=""><i></i></div>
+        <div class="about-copy">
+          <div class="eyebrow"><span class="eyebrow-mark">02</span>WHAT ITS FOR</div>
+          <h2 id="about-title">Less bloat<br><span class="headline-accent">More CodeRed</span></h2>
+          <p>CodeRed aims to have every training, debugging, and fun gimmicky feature, all built into one single mod. No plugins, no having to find the right addon and hope its creator keeps maintaining it every game update. Everything is already built in, and everything just works.</p>
+        </div>
+        <div class="about-side-note"><span class="side-note-line"></span><span>IT ALSO LOOKS PRETTY COOL</span></div>
+      </div>
+    </section>
+    <section class="section section-wiki" id="wiki-preview" aria-labelledby="wiki-title">
+      <div class="container wiki-cta">
+        <div class="wiki-cta-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H20v18H7.5A2.5 2.5 0 0 0 5 22V4.5Z"/><path d="M5 5h12M9 8h7M9 12h7"/></svg></div>
+        <div class="wiki-cta-copy">
+          <div class="eyebrow"><span class="eyebrow-mark">03</span>WHAT WE HAVE</div>
+          <h2 id="wiki-title">The details live<span class="headline-accent"> in the wiki</span></h2>
+          <p>See if CodeRed is the right fit for you, check out screenshots, in game windows, documentation on over 500+ command and settings, all in the wiki.</p>
+        </div>
+        <a class="button button--primary" href="wiki.html#top">Read the wiki<span class="button-arrow" aria-hidden="true">↑</span></a>
+        <div class="wiki-cta-glow" aria-hidden="true"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#top" aria-label="CodeRed home">
+        <span class="brand-word">CODE<span>RED</span></span>
+      </a>
+      <p>CodeRed is a product created by ItsBrank, CodeRed is not affiliated with, endorsed by, or supported by Psyonix LLC or Epic Games, Inc.</p>
+      <a class="back-to-top" href="#top">BACK TO TOP <span aria-hidden="true">↑</span></a>
     </div>
-   <div class="page-content">
-	    <div class="container">
-		    <div class="docs-overview py-3">
-			    <div class="row justify-content-center">
-				    <div class="col-12 col-lg-4 py-3">
-					    <div class="card shadow-sm">
-						    <div class="card-body">
-							    <h5 class="card-title mb-3">
-								    <span class="theme-icon-holder card-icon-holder me-2">
-								        <i class="fas fa-image"></i>
-							        </span>
-							        <span class="card-title-text">Previews</span>
-							    </h5>
-							    <div class="card-text">Screenshots of some of the basic features CodeRed has to offer in game.</div>
-							    <a class="card-link-mask" href="wiki.html#section-1"></a>
-						    </div>
-					    </div>
-				    </div>
-				    <div class="col-12 col-lg-4 py-3">
-					    <div class="card shadow-sm">
-						    <div class="card-body">
-							    <h5 class="card-title mb-3">
-								    <span class="theme-icon-holder card-icon-holder me-2">
-								        <i class="fas fa-download"></i>
-							        </span>
-							        <span class="card-title-text">Installing</span>
-							    </h5>
-							    <div class="card-text">Want to give CodeRed a try? Install it now and join the Discord for updates!</div>
-							    <a class="card-link-mask" href="wiki.html#section-2"></a>
-						    </div>
-					    </div>
-				    </div>
-                    <div class="col-12 col-lg-4 py-3">
-					    <div class="card shadow-sm">
-						    <div class="card-body">
-							    <h5 class="card-title mb-3">
-								    <span class="theme-icon-holder card-icon-holder me-2">
-								        <i class="fas fa-tools"></i>
-							        </span>
-							        <span class="card-title-text">Components</span>
-							    </h5>
-							    <div class="card-text">How to customize your settings, different ImGui options and styles, and custom key bindings.</div>
-							    <a class="card-link-mask" href="wiki.html#section-3"></a>
-						    </div>
-					    </div>
-				    </div>
-				    <div class="col-12 col-lg-4 py-3">
-					    <div class="card shadow-sm">
-						    <div class="card-body">
-							    <h5 class="card-title mb-3">
-								    <span class="theme-icon-holder card-icon-holder me-2">
-								        <i class="fas fa-box"></i>
-							        </span>
-							        <span class="card-title-text">Modules</span>
-							    </h5>
-							    <div class="card-text">Full documentation and examples for every command and setting that CodeRed has to offer.</div>
-							    <a class="card-link-mask" href="wiki.html#section-4"></a>
-						    </div>
-					    </div>
-				    </div>
-                    <div class="col-12 col-lg-4 py-3">
-					    <div class="card shadow-sm">
-						    <div class="card-body">
-							    <h5 class="card-title mb-3">
-								    <span class="theme-icon-holder card-icon-holder me-2">
-								        <i class="fas fa-id-card"></i>
-							        </span>
-							        <span class="card-title-text">Windows</span>
-							    </h5>
-							    <div class="card-text">Screenshots and descriptions on how to use all the built in windows.</div>
-							    <a class="card-link-mask" href="wiki.html#section-5"></a>
-						    </div>
-					    </div>
-				    </div>
-				    <div class="col-12 col-lg-4 py-3">
-					    <div class="card shadow-sm">
-						    <div class="card-body">
-							    <h5 class="card-title mb-3">
-								    <span class="theme-icon-holder card-icon-holder me-2">
-								        <i class="fas fa-lightbulb"></i>
-							        </span>
-							        <span class="card-title-text">FAQs</span>
-							    </h5>
-							    <div class="card-text">Basic questions and answers you might have about CodeRed.</div>
-							    <a class="card-link-mask" href="wiki.html#section-6"></a>
-						    </div>
-					    </div>
-				    </div>
-				    <div class="col-12 col-lg-4 py-3">
-					    <div class="card shadow-sm">
-						    <div class="card-body">
-							    <h5 class="card-title mb-3">
-								    <span class="theme-icon-holder card-icon-holder me-2">
-								        <i class="fas fa-book"></i>
-							        </span>
-							        <span class="card-title-text">Changelog</span>
-							    </h5>
-							    <div class="card-text">Full list of patch notes and changes for the mod itself and the launcher.</div>
-							    <a class="card-link-mask" href="changelog.html"></a>
-						    </div>
-					    </div>
-				    </div>
-			    </div>
-		    </div>
-		</div>
-    </div>
-    <footer class="footer">
-	    <div class="footer-bottom text-center py-5">
-            <p class="copyright" style="color:#80848E">CodeRed is a product created and owned by ItsBrank, CodeRed is not affiliated with, endorsed by, or supported by Psyonix LLC or Epic Games, Inc.</p>
-	    </div>
-    </footer>
-    <script src="assets/plugins/popper.min.js"></script>
-    <script src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
-    <script src="assets/plugins/smoothscroll.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.8/highlight.min.js"></script>
-    <script src="assets/js/highlight-custom.js"></script>
-    <script src="assets/plugins/simplelightbox/simple-lightbox.min.js"></script>
-    <script src="assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
-    <script src="assets/js/docs.js"></script>
+  </footer>
 </body>
 </html>
