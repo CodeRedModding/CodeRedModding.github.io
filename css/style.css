@@ -1375,9 +1375,9 @@ h2 {
     display: grid;
     align-content: center;
     justify-items: center;
-    gap: 6px;
+    gap: 8px;
     border: 1px solid var(--line-strong);
-    border-radius: 10px;
+    border-radius: var(--button-radius);
     color: var(--text);
     background: rgba(255, 255, 255, 0.025);
     cursor: pointer;
@@ -3245,8 +3245,8 @@ html:has(#wiki-search:focus) {
   .wiki-sidebar {
     position: static;
     display: none;
-    max-height: min(60vh, 550px);
-    margin-bottom: 17px;
+    max-height: min(80vh, 650px);
+    margin-bottom: 25px;
   }
 
   .wiki-sidebar.is-open {
