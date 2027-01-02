@@ -1375,7 +1375,7 @@ h2 {
     display: grid;
     align-content: center;
     justify-items: center;
-    gap: 8px;
+    gap: 5px;
     border: 1px solid var(--line-strong);
     border-radius: var(--button-radius);
     color: var(--text);
@@ -1386,17 +1386,9 @@ h2 {
   .menu-toggle span {
     display: block;
     width: 16px;
-    height: 1.5px;
+    height: 1px;
     background: #e7e7e7;
     transition: transform 0.2s ease;
-  }
-
-  .menu-toggle[aria-expanded="true"] span:first-child {
-    transform: translateY(3.75px) rotate(45deg);
-  }
-
-  .menu-toggle[aria-expanded="true"] span:last-child {
-    transform: translateY(-3.75px) rotate(-45deg);
   }
 
   .primary-nav {
@@ -4607,4 +4599,60 @@ body.wiki-site .page-glow--bottom {
 /* Screenshot surrounding area */
 #image-lightbox .lightbox-figure {
   background: rgba(20, 25, 35, 0.1) !important;
+}
+
+/* ==========================================
+   LANDING PAGE — MOBILE SPACING ADJUSTMENTS
+   Scoped to the landing page so wiki and
+   changelog layouts remain unchanged.
+   ========================================== */
+
+@media (max-width: 760px) {
+  body:not(.wiki-site) .hero {
+    padding: 34px 0 18px;
+  }
+
+  body:not(.wiki-site) .section-features {
+    padding: 56px 0;
+  }
+
+  body:not(.wiki-site) .section-about {
+    padding: 12px 0 56px;
+  }
+
+  body:not(.wiki-site) .section-wiki {
+    padding: 48px 0 56px;
+  }
+
+  body:not(.wiki-site) .hero-actions .button {
+    min-height: 42px;
+    padding-inline: 15px;
+    gap: 14px;
+  }
+}
+
+@media (max-width: 420px) {
+  body:not(.wiki-site) .hero-actions {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  body:not(.wiki-site) .hero-actions .button {
+    width: auto;
+    min-height: 40px;
+    padding-inline: 13px;
+    gap: 10px;
+  }
+
+  body:not(.wiki-site) .wiki-cta {
+    padding: 22px 18px;
+    gap: 14px;
+  }
+
+  body:not(.wiki-site) .wiki-cta > .button {
+    width: auto;
+    min-height: 40px;
+  }
 }
